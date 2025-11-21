@@ -55,6 +55,21 @@ Evaluated on a held-out test set:
 
 ---
 
+## Hi-C heatmaps: sample 1799 (loop, left) and sample 2708 (non-loop control, right)
+
+<table>
+  <tr>
+    <td style="border-right: 3px solid #ccc; padding-right: 10px;">
+      <img src="images/HiC_heatmap_loop.png" width="100%"/>
+    </td>
+    <td style="padding-left: 10px;">
+      <img src="images/HiC_heatmap_non_loop.png" width="100%"/>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## CNN Activation Maps: What the Model Learns
 
 <table>
