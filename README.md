@@ -132,7 +132,8 @@ The model makes decisions based on **precise spatial patterns**, not just peak i
 
 ## Final Summary
 
-This project demonstrates that a compact CNN can accurately distinguish **true chromatin loops** from **non-loop** interactions using only 1D epigenomic features at 5 kb resolution.  
+This project demonstrates that a compact CNN can accurately distinguish **true chromatin loops** from **non-loop** interactions using only 1D epigenomic features at 5 kb resolution.
+
 Even though many non-loop candidates contain **CTCF peaks at both anchors**, the model successfully learns the subtle **spatial and combinatorial patterns** of CTCF, RAD21, and ATAC-seq signals that are characteristic of real loop anchors.
 
 Through Explainable AI (XAI) analyses with SHAP, we show that the CNN focuses on biologically meaningful features—such as central, high-intensity CTCF/RAD21 patterns—and correctly identifies when these features are misaligned or absent in non-loop controls.
